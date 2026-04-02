@@ -1,0 +1,22 @@
+# AI Voice Input - Requirements
+
+# Audio
+pyaudio>=0.2.14
+av>=10.0.0
+
+# ASR - Whisper
+openai-whisper>=20231117
+
+# Wake Word
+openwakeword>=0.2.0
+piper-tts>=1.0.0  # 本地TTS用于语音反馈
+
+# UI
+pyqt6>=6.6.0
+
+# Global Hotkey
+pynput>=1.7.6
+
+# Utilities
+numpy>=1.24.0
+soundfile>=0.12.1
