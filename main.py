@@ -71,7 +71,7 @@ class VoiceInputApp:
             print("\n📌 使用方法:")
             print("   点击悬浮球或托盘图标开始说话")
             print("   说完停顿1秒自动识别输入")
-            print("   停顿3秒自动停止")
+            print("   停顿10秒自动停止")
             print()
 
         self._start_keyboard_listener()
@@ -176,9 +176,9 @@ class VoiceInputApp:
 
             silence_duration = self.recorder.get_silence_duration()
 
-            # 5秒静音停止
-            if silence_duration >= 5.0:
-                print("\n检测到3秒静音，自动停止")
+            # 10秒静音停止
+            if silence_duration >= 10.0:
+                print("\n检测到10秒静音，自动停止")
                 self._stop_recording()
                 break
 
